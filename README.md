@@ -2,7 +2,7 @@
 
 Your radar for competitive Age of Empires II, without spoilers.
 
-**Website: https://jguardiola-dev.github.io/aoe2radar/** (en español: https://jguardiola-dev.github.io/aoe2radar/es/)
+**Website: https://aoe2radar.github.io/** (en español: https://aoe2radar.github.io/es/)
 
 🇪🇸 Español: [ver más abajo](#español)
 
